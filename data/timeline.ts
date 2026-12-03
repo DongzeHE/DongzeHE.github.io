@@ -233,8 +233,13 @@ export const timelineData: TimelineEntry[] = [
     links: [
       {
         label: "Paper",
-        url: "https://doi.org/10.1093/bioinformatics/btae412",
+        url: "https://academic.oup.com/bioinformatics/article/40/Supplement_1/i297/7700855",
         icon: "paper",
+      },
+      {
+        label: "GitHub",
+        url: "https://github.com/COMBINE-lab/forseti",
+        icon: "github",
       },
     ],
     techStack: ["Rust", "Python", "Statistical Modeling"],
