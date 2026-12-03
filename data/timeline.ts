@@ -46,6 +46,11 @@ export const timelineData: TimelineEntry[] = [
         url: "https://www.biorxiv.org/content/10.64898/2026.11.05.764594v1",
         icon: "paper",
       },
+      {
+        label: "GitHub",
+        url: "https://github.com/COMBINE-lab/simpleaf",
+        icon: "github",
+      },
     ],
     techStack: ["Single-cell Analysis", "simpleaf", "Probe-level Quantification"],
   },
